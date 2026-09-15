@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+pymupdf
+shapely
+networkx
+numpy
+sqlalchemy
+groq
+python-dotenv
+python-multipart
+pillow
+pytest

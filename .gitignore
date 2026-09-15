@@ -1,0 +1,10 @@
+# Sample plan drawings and reference images -- not project source, and the
+# PDFs/PNGs bulk up the repo for no benefit to anyone cloning it.
+samples/
+
+# Claude Code local tooling config -- machine-specific, not project source.
+.claude/
+
+# Leftover debug output from manual API testing, not real project artifacts.
+remaining_check2.json
+remaining_check3.json

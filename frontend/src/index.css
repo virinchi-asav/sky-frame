@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  overflow: hidden;
+}
+
+body {
+  font-family: ui-sans-serif, system-ui, -apple-system, sans-serif;
+  background: #0b0d10;
+  color: #e5e7eb;
+}
+
+@keyframes fadeslide {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Project Report (reporting module) -- printing/exporting the report should
+   show only the report itself, not the 3D viewer or side panels underneath
+   it. Forced light background regardless of the app's dark theme since
+   that's what actually prints legibly on paper/PDF. */
+@media print {
+  body * {
+    visibility: hidden;
+  }
+  .print-report,
+  .print-report * {
+    visibility: visible;
+  }
+  .print-report {
+    position: absolute;
+    inset: 0;
+    background: #fff;
+    color: #111827;
+    overflow: visible !important;
+  }
+}
